@@ -3,7 +3,7 @@
 Companion repository for ***The Claude Skills Playbook: 60 Practical No-Code AI Workflows for Small Business Owners and Professionals*** by **Ossama Hashim**.
 
 ### Quick Download
-- **One-Click Bundle:** Download [`ALL-60-CLAUDE-SKILLS.zip`](https://github.com/SamoTech/claude-skills-playbook/releases/latest/download/ALL-60-CLAUDE-SKILLS.zip) (all 60 Skills, test fixtures, and 60 individual ready-to-upload ZIPs).
+- **One-Click Bundle:** Download [`ALL-60-CLAUDE-SKILLS.zip`](https://github.com/SamoTech/claude-skills-playbook/raw/main/ALL-60-CLAUDE-SKILLS.zip) (all 60 Skills, test fixtures, and 60 individual ready-to-upload ZIPs).
 - **Reader Hub & Book Links:** [ossama-hashim.web.app/links](https://ossama-hashim.web.app/links)
 - **Setup Guide:** Read [`INSTALL.md`](./INSTALL.md) (includes both 1-click ZIP upload and the guaranteed Free-Plan Project/Paste method).
 
