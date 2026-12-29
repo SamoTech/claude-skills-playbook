@@ -44,5 +44,7 @@ Then invoke directly with `/<skill-name>` or let Claude trigger it automatically
 
 Each Skill in this repo has a full chapter entry in ***The Claude Skills Playbook*** by **Ossama Hashim**—including when to use it, worked examples, verification checklists, common failure modes + exact repairs, human decision boundaries, and a 30-day rollout plan.
 
-- All companion links & book editions: **https://ossama-hashim.web.app/links**
+- **Kindle Edition on Amazon:** https://www.amazon.com/dp/B0HY6LR1L5
+- **Paperback Edition on Amazon (ISBN 9798158516283):** https://www.amazon.com/dp/B0HY6RGRTZ
+- **All companion links & downloads:** https://ossama-hashim.web.app/links#claude-skills
 - Author page on Amazon: **https://www.amazon.com/author/ossama.hashim**
