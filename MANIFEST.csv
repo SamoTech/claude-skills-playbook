@@ -1,0 +1,61 @@
+skill,title,folder,lines,description_chars
+document-intake-sorter,Document Intake Sorter,01-administration,70,278
+file-naming-standard,File Naming Standard,01-administration,69,272
+form-requirements-preflight,Form Requirements Preflight,01-administration,75,315
+meeting-notes-to-actions,Meeting Notes to Actions,01-administration,76,254
+policy-plain-language-brief,Policy Plain Language Brief,01-administration,76,282
+recurring-task-scheduler,Recurring Task Scheduler,01-administration,68,261
+sop-writer,SOP Writer,01-administration,78,241
+supplier-reorder-sheet,Supplier Reorder Sheet,01-administration,67,288
+travel-itinerary-builder,Travel Itinerary Builder,01-administration,70,297
+vendor-quote-comparison,Vendor Quote Comparison,01-administration,72,292
+bad-news-email,Bad News Email,02-email-and-clients,65,253
+client-onboarding-kit,Client Onboarding Kit,02-email-and-clients,69,270
+client-reply-drafter,Client Reply Drafter,02-email-and-clients,70,270
+complaint-triage-classifier,Complaint Triage Classifier,02-email-and-clients,69,253
+follow-up-sequencer,Follow-up Sequencer,02-email-and-clients,67,246
+hard-email-de-escalator,Hard Email De-escalator,02-email-and-clients,66,268
+inbox-cleanup-plan,Inbox Cleanup Plan,02-email-and-clients,68,277
+meeting-request-writer,Meeting Request Writer,02-email-and-clients,68,284
+quote-request-writer,Quote Request Writer,02-email-and-clients,67,238
+scope-change-email,Scope Change Email,02-email-and-clients,62,272
+case-study-builder,Case Study Builder,03-sales-and-marketing,69,292
+cold-outreach-personalizer,Cold Outreach Personalizer,03-sales-and-marketing,72,272
+content-calendar-30-days,Content Calendar for 30 Days,03-sales-and-marketing,67,249
+discovery-call-guide,Discovery Call Guide,03-sales-and-marketing,70,260
+landing-page-copy-audit,Landing Page Copy Audit,03-sales-and-marketing,63,245
+objection-library,Objection Library,03-sales-and-marketing,64,291
+offer-clarity-builder,Offer Clarity Builder,03-sales-and-marketing,72,292
+pricing-page-review,Pricing Page Review,03-sales-and-marketing,66,261
+proposal-skeleton,Proposal Skeleton,03-sales-and-marketing,68,288
+review-request-sequence,Review Request Sequence,03-sales-and-marketing,65,280
+ar-aging-chaser,Receivables Aging Chaser,04-finance,69,301
+budget-vs-actual-explainer,Budget vs Actual Explainer,04-finance,66,268
+cash-flow-13-week,Cash Flow 13-Week Forecast,04-finance,71,307
+expense-categorizer,Expense Categoriser,04-finance,69,273
+funding-one-pager,Funding One-Pager,04-finance,65,277
+invoice-preflight-checker,Invoice Preflight Checker,04-finance,67,257
+month-end-close-checklist,Month-End Close Checklist,04-finance,66,248
+pricing-margin-calculator,Pricing and Margin Calculator,04-finance,69,282
+quote-to-cash-tracker,Quote to Cash Tracker,04-finance,60,229
+subscription-audit,Subscription Audit,04-finance,67,286
+competitor-teardown,Competitor Teardown,05-research-and-documents,69,265
+csv-cleaner,CSV Cleaner,05-research-and-documents,70,285
+long-document-summarizer,Long Document Summariser,05-research-and-documents,62,270
+pdf-table-extractor,Table Extractor,05-research-and-documents,64,247
+slide-storyline-builder,Slide Storyline Builder,05-research-and-documents,68,279
+source-graded-research-brief,Source-Graded Research Brief,05-research-and-documents,70,307
+spreadsheet-spec-builder,Spreadsheet Spec Builder,05-research-and-documents,67,275
+style-guide-enforcer,Style Guide Enforcer,05-research-and-documents,62,246
+survey-designer,Survey Designer,05-research-and-documents,65,301
+translation-review-loop,Translation Review Loop,05-research-and-documents,62,288
+hallucination-tripwire,Hallucination Tripwire,06-project-and-quality,67,329
+handover-pack-builder,Handover Pack Builder,06-project-and-quality,63,271
+output-fact-checker,Output Fact-Checker,06-project-and-quality,59,255
+project-kickoff-canvas,Project Kickoff Canvas,06-project-and-quality,66,269
+prompt-regression-tester,Prompt Regression Tester,06-project-and-quality,64,291
+raci-builder,RACI Builder,06-project-and-quality,64,265
+risk-register-builder,Risk Register Builder,06-project-and-quality,64,247
+skill-audit,Skill Audit,06-project-and-quality,66,278
+skill-version-control,Skill Version Control,06-project-and-quality,63,278
+weekly-status-report,Weekly Status Report,06-project-and-quality,62,227
