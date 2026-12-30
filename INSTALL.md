@@ -42,7 +42,7 @@ Then invoke directly with `/<skill-name>` or let Claude trigger it automatically
 
 ## Need the Complete Playbook?
 
-Each Skill in this repo has a full chapter entry in ***The Claude Skills Playbook*** by **Ossama Hashim**—including when to use it, worked examples, verification checklists, common failure modes + exact repairs, human decision boundaries, and a 30-day rollout plan.
+Each Skill in this repo has a full chapter entry in ***Claude Skills for Small Business*** by **Ossama Hashim**—including when to use it, worked examples, verification checklists, common failure modes + exact repairs, human decision boundaries, and a 30-day rollout plan.
 
 - **Kindle Edition on Amazon:** https://www.amazon.com/dp/B0HY6LR1L5
 - **Paperback Edition on Amazon (ISBN 9798158516283):** https://www.amazon.com/dp/B0HY6RGRTZ

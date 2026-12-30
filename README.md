@@ -1,6 +1,6 @@
-# The Claude Skills Playbook — Official 60 Companion Skills
+# Claude Skills for Small Business — Official 60 Companion Skills
 
-Companion repository for ***The Claude Skills Playbook: 60 Practical No-Code AI Workflows for Small Business Owners and Professionals*** by **Ossama Hashim**.
+Companion repository for ***Claude Skills for Small Business: 60 Ready-to-Install SKILL.md Packages with Worked Examples, Failure Repairs, and 90-Second QA Checklists*** by **Ossama Hashim**.
 
 ### Quick Download & Get the Playbook
 - **Get the Book on Amazon:** [Kindle Edition (Kindle Unlimited / $4.99)](https://www.amazon.com/dp/B0HY6LR1L5) &bull; [Paperback 6&times;9 Edition ($16.99, ISBN `9798158516283`)](https://www.amazon.com/dp/B0HY6RGRTZ)
