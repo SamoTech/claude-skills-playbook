@@ -5,7 +5,8 @@ Companion repository for ***Claude Skills for Small Business: 60 Ready-to-Instal
 ### Quick Download & Get the Playbook
 - **Get the Book on Amazon:** [Kindle Edition (Kindle Unlimited / $4.99)](https://www.amazon.com/dp/B0HY6LR1L5) &bull; [Paperback 6&times;9 Edition ($16.99, ISBN `9798158516283`)](https://www.amazon.com/dp/B0HY6RGRTZ)
 - **One-Click Free Bundle:** Download [`ALL-60-CLAUDE-SKILLS.zip`](https://github.com/SamoTech/claude-skills-playbook/raw/main/ALL-60-CLAUDE-SKILLS.zip) (all 60 Skills, 60 test fixtures, and 60 individual ready-to-upload ZIPs).
-- **Reader Hub & All Links:** [ossama-hashim.web.app/links](https://ossama-hashim.web.app/links#claude-skills)
+- **Official Book Page & Interactive 60-Skill Index:** [ossama-hashim.cv/books/claude-skills-for-small-business/](https://ossama-hashim.cv/books/claude-skills-for-small-business/) &bull; [Reader Hub (`/links`)](https://ossama-hashim.cv/links/)
+- **Machine-Readable Catalog (AXO / GEO):** [`manifest.json`](https://ossama-hashim.cv/books/claude-skills-for-small-business/manifest.json) &bull; [`llms.txt`](https://ossama-hashim.cv/books/claude-skills-for-small-business/llms.txt)
 - **Setup Guide:** Read [`INSTALL.md`](./INSTALL.md) (includes both 1-click ZIP upload and the guaranteed Free-Plan Project/Paste method).
 
 ---
@@ -117,4 +118,4 @@ Every Skill in this repository is **plain-text Markdown instructions only**—no
 
 ---
 
-*Independent companion repository by [Ossama Hashim](https://ossama-hashim.web.app/links). Not affiliated with, endorsed by, or sponsored by Anthropic PBC.*
+*Independent companion repository by [Ossama Hashim](https://ossama-hashim.cv/). Not affiliated with, endorsed by, or sponsored by Anthropic PBC.*

@@ -46,5 +46,6 @@ Each Skill in this repo has a full chapter entry in ***Claude Skills for Small B
 
 - **Kindle Edition on Amazon:** https://www.amazon.com/dp/B0HY6LR1L5
 - **Paperback Edition on Amazon (ISBN 9798158516283):** https://www.amazon.com/dp/B0HY6RGRTZ
-- **All companion links & downloads:** https://ossama-hashim.web.app/links#claude-skills
-- Author page on Amazon: **https://www.amazon.com/author/ossama.hashim**
+- **Official Book Page & 60-Skill Index:** https://ossama-hashim.cv/books/claude-skills-for-small-business/
+- **All companion links & downloads:** https://ossama-hashim.cv/links/
+- **Author page on Amazon:** https://www.amazon.com/author/ossama.hashim
