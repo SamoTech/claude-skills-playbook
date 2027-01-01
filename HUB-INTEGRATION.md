@@ -1,0 +1,3 @@
+# Hub integration
+
+Central [Master Standard v1.0.0](https://github.com/SamoTech/ossama-hashim-portfolio/blob/810b24882b542d7f2e06a8a9eef18aa4384504ba/docs/hub/MASTER-STANDARD.md). Public companion repository for Claude Skills for Small Business. Official landing: https://ossama-hashim.cv/books/claude-skills-for-small-business/. Public repository and book links verified in README; live SEO, GA4 and monetization status UNKNOWN. The Hub hosts the landing separately; this repository preserves companion content and downloadable bundles. Maintain catalog, internal links, external purchase links and version consistency. No independent hosting or legacy redirect assumed. See [deployment](DEPLOYMENT.md) and [recovery](RECOVERY.md).
