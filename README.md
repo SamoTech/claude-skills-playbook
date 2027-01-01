@@ -119,3 +119,8 @@ Every Skill in this repository is **plain-text Markdown instructions only**—no
 ---
 
 *Independent companion repository by [Ossama Hashim](https://ossama-hashim.cv/). Not affiliated with, endorsed by, or sponsored by Anthropic PBC.*
+
+
+## Hub governance
+
+See [Hub integration](HUB-INTEGRATION.md), [agent rules](AGENTS.md), [release procedure](DEPLOYMENT.md) and [recovery](RECOVERY.md).
